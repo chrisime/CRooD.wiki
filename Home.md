@@ -8,4 +8,4 @@ CRooD is easy to integrate into your current project if it's already based on [j
 
 You can find out more about the generator [here](DomainGenerator).
 
-And [this](How to setup your project) is how you setup or modify your project.
+And [this](How-to-setup-your-project) is how you setup or modify your project.
