@@ -11,7 +11,7 @@ public class MyTestRepo extends CRUDService<TestRecord, Long, TestDomain> {
 
     // create, update, delete, exists and other methods are now available in a typesafe way
 
-    public TestDomain findByNameWhereIsActive(String name) {
+    public String findNameWhereIsActive() {
         return fetchOptionalWhere(TEST.NAME, TEST.NAME::isActive).orElseThrow(() -> new NotFoundException(name + " not found"));
     }
     
@@ -25,7 +25,7 @@ class MyTestRepo(dslContext: DSLContext): CRUDService<TestRecord, Long, TestDoma
 
     // create, update, delete, exists and other methods are now available in a typesafe way
 
-    fun findByNameWhereIsActive(name: String): TestDomain {
+    fun findNameWhereIsActive(): String {
         return fetchOneWhere(TEST.NAME) {
             TEST.NAME.isActive()
         } ?: throw NotFoundException("$name not found")
