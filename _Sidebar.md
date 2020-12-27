@@ -3,5 +3,5 @@
   * [Gradle & Maven Plugin](./Plugins)
 * [Generator](./Generator)
   * [CRooD Generator](./CrooDGenerator)
-* [CRooD Service](./CRooDService)
+* [CRUD Service](./CRUDService)
   * [Examples](./Examples)
