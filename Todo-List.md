@@ -11,9 +11,11 @@
 ## Release 0.2.x
 * write some tests :x:
 
-## Release v0.3.x
+## Release v0.3.0
 * CRUDService: provide an "update with where condition" method :x: 
+
+## Release v0.3.x
 * DomainGenerator: allow composite primary keys :x:
 
-## Release v0.4.x
+## Future
 * make everything more configurable :x:
