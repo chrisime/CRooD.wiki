@@ -1,0 +1,6 @@
+* [Home](./Home)
+* [How to setup your Project](./How-to-start)
+  * [Gradle & Maven Plugin](./Plugins)
+* [Generator](./Generator)
+  * [CRooD Generator](./CrooDGenerator)
+* [CRooD Service](./CRooDService)
