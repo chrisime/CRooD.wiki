@@ -1,4 +1,4 @@
-# CRooD
+# A brief Introduction to CRooD
 
 An easy-to-use CRUD service/repository written in Kotlin and based on [jOOQ](https://jooq.org/) that combined 
 with the included [DomainGenerator](https://github.com/chrisime/CRooD/blob/main/src/main/kotlin/xyz/chrisime/crood/codegen/DomainGenerator.kt) helps you to avoid writing boiler-plate code. You will never have to manually write data transfer objects again :-)
