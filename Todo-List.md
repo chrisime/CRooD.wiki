@@ -1,5 +1,3 @@
-# Todo List
-
 ## General
 * Wiki: keep it up2date :bangbang:
 
